@@ -1,0 +1,20 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<h2>Job Skill Matcher</h2>
+<button id="analyzeBtn">Analyze Job</button>
+<div id="result" style="display:none;">
+  <h3 id="score"></h3>
+  <div class="bar"><div id="progress"></div></div>
+  <h4>Matched Skills</h4><ul id="matched"></ul>
+  <h4>Missing Skills</h4><ul id="missing"></ul>
+  <button id="copyBtn">Copy Summary</button>
+</div>
+<script src="../utils.js"></script>
+<script src="popup.js"></script>
+</body>
+</html>
